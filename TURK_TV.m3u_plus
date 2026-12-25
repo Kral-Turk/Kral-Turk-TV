@@ -387,7 +387,7 @@ http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/48881
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5)
 #EXTVLCOPT:http-origin=https://main.uxsyplayer425b9907af.click
 #EXTVLCOPT:http-referrer=https://main.uxsyplayer425b9907af.click/
-http://92.5.166.217:8087/beinsportskutu1
+http://92.5.166.217:8087/bs1kutu
 
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/mqo9m8b.jpeg" group-title="WEB SPOR KANALI" ,Web XYZSPORTS
 #EXTVLCOPT:http-user-agent=salam
@@ -396,11 +396,11 @@ http://telif-atma-deathless-siker-adami-free-yayin.mywire.org/redom/packet/1.m3u
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/3apwt19.jpeg" group-title="WEB SPOR KANALI" ,Web VARSPORTS
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5)
-http://92.5.166.217:8087/beinsports1
+http://92.5.166.217:8087/bs1hd
 
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/95fovn8.png" group-title="WEB SPOR KANALI" ,Web JUSTINSPORTS
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)
-http://92.5.166.2178087/bein1sd
+http://92.5.166.217:8087/beins1sd
 
 
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/h8idt8o.jpg" group-title="WEB SPOR KANALI", Web TRGOALS
